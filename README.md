@@ -8,7 +8,7 @@
   <a href="https://github.com/Sankalpps">
     <img src="https://komarev.com/ghpvc/?username=Sankalpps&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
   </a>
-  <a href="https://drive.google.com/file/d/1yfYHQoRJs8VKunP_ZQTKD8BoUYomZyB5/view?usp=sharing">
+  <a href="https://drive.google.com/file/d/10DLVP7skUAqkIhNcMq0-Vz59-ToTTzsi/view?usp=drivesdk">
     <img src="https://img.shields.io/badge/📄%20View%20Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" />
   </a>
   <a href="https://github.com/Sankalpps?tab=followers">
