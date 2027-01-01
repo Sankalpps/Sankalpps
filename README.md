@@ -30,6 +30,14 @@ I build web apps with React and Node.js. Right now, I'm working on tools that he
   </tr>
 </table>
 
+### Fly Home Together
+
+A planning pilot for students to compare travel dates and pool interest in group flights across India.
+
+Python · SQLite
+
+[Explore Fly Home Together](https://github.com/Sankalpps/Fly-home-together) · [Live demo](https://fly-home-together.onrender.com/)
+
 ## Current focus
 
 - **Algorithms in C++** · Comparing how different data structures affect speed and memory use.
