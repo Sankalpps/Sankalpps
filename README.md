@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://drive.google.com/file/d/10DLVP7skUAqkIhNcMq0-Vz59-ToTTzsi/view?usp=drivesdk"><img src="./assets/resume.png" width="138" alt="View résumé"></a>&nbsp;<a href="https://www.linkedin.com/in/sankalp-ps-423bab318/"><img src="./assets/linkedin.png" width="124" alt="LinkedIn"></a>
-  <a href="mailto:sankalpps2020@gmail.com"><img src="./assets/email.png" width="100" alt="Email"></a>&nbsp;<a href="https://leetcode.com/u/v3wyp542hu/"><img src="./assets/leetcode.png" width="133" alt="LeetCode"></a>
+  <a href="mailto:sankalpps2020@gmail.com"><img src="./assets/email.png" width="100" alt="Email"></a>&nbsp;<a href="https://leetcode.com/u/Sankalp_PS/"><img src="./assets/leetcode.png" width="133" alt="LeetCode"></a>
 </p>
 
 I build web apps with React and Node.js. My current projects help students plan flights home, residents find city services, and people track their carbon footprint.
@@ -76,16 +76,27 @@ I build web apps with React and Node.js. My current projects help students plan 
 
 <a href="https://github.com/Sankalpps#contribution-activity"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sankalpps&amp;bg_color=FFFFFF&amp;color=344F69&amp;line=087F79&amp;point=155D84&amp;area=true&amp;area_color=8CD2CB&amp;hide_border=true&amp;hide_title=true" alt="Daily contributions over the last month"></a>
 
+### GitHub contribution calendar
+
+<p align="center">
+  <a href="https://github.com/Sankalpps#contribution-activity"><img src="https://ghchart.rshah.org/087F79/Sankalpps" width="100%" alt="Daily GitHub contributions for Sankalpps"></a>
+</p>
+
 <p align="center">
   <a href="https://github.com/Sankalpps?tab=followers"><img width="86" src="https://img.shields.io/github/followers/Sankalpps?label=Followers&amp;style=flat&amp;labelColor=456076&amp;color=21618A" alt="GitHub followers"></a>
   <img width="121" src="https://komarev.com/ghpvc/?username=Sankalpps&amp;label=Profile%20views&amp;color=0c796f&amp;style=flat" alt="Profile views">
-  &nbsp; <a href="https://github.com/Sankalpps#contribution-activity">Contribution&nbsp;calendar&nbsp;↗</a>
 </p>
 
 ### GitHub trophies
 
 <p align="center">
   <img width="100%" src="https://github-trophies.vercel.app/?username=Sankalpps&amp;theme=flat&amp;no-frame=true&amp;title=MultiLanguage,Commits,Repositories,Stars,Followers,PullRequest&amp;column=6&amp;margin-w=8&amp;margin-h=6" alt="Trophies for languages, commits, repositories, stars, followers and pull requests">
+</p>
+
+## LeetCode activity
+
+<p align="center">
+  <a href="https://leetcode.com/u/Sankalp_PS/"><img src="https://leetcard.jacoblin.cool/Sankalp_PS?theme=light&amp;ext=heatmap&amp;animation=false" width="600" alt="Sankalp_PS · LeetCode problems solved and activity over the last 52 weeks"></a>
 </p>
 
 ## Let's collaborate
