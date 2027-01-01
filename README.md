@@ -7,36 +7,37 @@
   <a href="mailto:sankalpps2020@gmail.com"><img src="./assets/email.png" width="100" alt="Email"></a>&nbsp;<a href="https://leetcode.com/u/v3wyp542hu/"><img src="./assets/leetcode.png" width="133" alt="LeetCode"></a>
 </p>
 
-I build web apps with React and Node.js. Right now, I'm working on tools that help people find city services and understand their carbon footprint.
+I build web apps with React and Node.js. My current projects help students plan flights home, residents find city services, and people track their carbon footprint.
 
 ## Featured projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="middle">
+      <a href="https://github.com/Sankalpps/Fly-home-together"><img src="./assets/fly-home-together.png" width="100%" alt="Fly Home Together · Student travel"></a>
+    </td>
+    <td width="50%" valign="middle">
+      <p><strong><a href="https://github.com/Sankalpps/Fly-home-together">Fly Home Together&nbsp;↗</a></strong> &nbsp; <code>Pilot</code></p>
+      <p>Students compare travel dates and gauge interest in group flights home across India.</p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
       <a href="https://github.com/Sankalpps/SmartBharat"><img src="./assets/smartbharat.png" width="100%" alt="SmartBharat · Civic tech"></a>
-      <p>My team and I are building a platform where residents can find local services and take part in city initiatives.</p>
+      <p>My team and I are building a platform for residents to find city services and join local initiatives.</p>
       <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Node.js</code></p>
     </td>
-    <td width="50%" valign="top">
+    <td valign="top">
       <a href="https://github.com/Sankalpps/Carbon_foot_print"><img src="./assets/carbon.png" width="100%" alt="Carbon Footprint · Climate"></a>
-      <p>I'm building a tracker that helps people see how their everyday choices affect their carbon footprint.</p>
+      <p>I'm building a tracker that shows how everyday choices affect a person's carbon footprint.</p>
       <p><code>In development</code></p>
     </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Sankalpps/SmartBharat"><strong>Explore SmartBharat&nbsp;↗</strong></a></td>
-    <td><a href="https://github.com/Sankalpps/Carbon_foot_print"><strong>Explore Carbon Footprint&nbsp;↗</strong></a></td>
+    <td><a href="https://github.com/Sankalpps/SmartBharat"><strong>SmartBharat ↗</strong></a></td>
+    <td><a href="https://github.com/Sankalpps/Carbon_foot_print"><strong>Carbon Footprint ↗</strong></a></td>
   </tr>
 </table>
-
-<a href="https://github.com/Sankalpps/Fly-home-together"><img src="./assets/fly-home-together.png" width="50%" alt="Fly Home Together · Student travel"></a>
-
-A planning pilot for students to compare travel dates and pool interest in group flights across India.
-
-Python · SQLite
-
-[Explore Fly Home Together](https://github.com/Sankalpps/Fly-home-together) · [Live demo](https://fly-home-together.onrender.com/)
 
 ## Current focus
 
