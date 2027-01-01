@@ -1,295 +1,92 @@
-<div align="center">
-
-# 👋 Hi, I'm **Sankalp P S**
-
-### 💻 Computer Science & Engineering Student | Full-Stack Developer | Problem Solver
-
-<p>
-  <a href="https://github.com/Sankalpps">
-    <img src="https://komarev.com/ghpvc/?username=Sankalpps&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
-  </a>
-  <a href="https://drive.google.com/file/d/10DLVP7skUAqkIhNcMq0-Vz59-ToTTzsi/view?usp=drivesdk">
-    <img src="https://img.shields.io/badge/📄%20View%20Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" />
-  </a>
-  <a href="https://github.com/Sankalpps?tab=followers">
-    <img src="https://img.shields.io/github/followers/Sankalpps?label=Followers&style=for-the-badge&color=236ad3" alt="Followers"/>
-  </a>
+<p align="center">
+  <a href="https://github.com/Sankalpps"><img src="./assets/profile.png" width="100%" alt="Sankalp P S · Full-stack developer · Computer Science and Engineering student"></a>
 </p>
-
-<p>
-  <a href="https://github.com/Sankalpps">
-    <img src="https://img.shields.io/badge/GitHub-Sankalpps-181717?style=flat-square&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/sankalp-ps-423bab318/">
-    <img src="https://img.shields.io/badge/LinkedIn-Sankalp%20P%20S-0A66C2?style=flat-square&logo=linkedin" />
-  </a>
-  <a href="mailto:sankalpps2020@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-</div>
-
----
-
-## 🚀 About Me
-
-I'm a **Computer Science & Engineering student** passionate about building practical software and continuously improving my problem-solving skills.
-
-I enjoy working across the stack — from creating responsive interfaces to developing backend services, working with databases, and exploring data-driven applications.
-
-```text
-🎓 Computer Science & Engineering
-💡 Interested in Software Development
-🌐 Full-Stack Web Development
-🧠 Data Structures & Problem Solving
-🤖 Exploring AI / ML
-🚀 Building practical projects
-🤝 Open to collaboration & hackathons
-```
-
----
-
-## 🔭 Currently Working On
-
-### 🌱 Carbon Footprint
-
-A project focused on **carbon footprint tracking and awareness**.
-
-🔗 [View Repository →](https://github.com/Sankalpps/Carbon_foot_print)
-
-### 🇮🇳 SmartBharat
-
-A collaborative project aimed at building a platform around **smart-city services and citizen engagement**.
-
-🔗 [View Repository →](https://github.com/Sankalpps/SmartBharat)
-
----
-
-## 🧠 Currently Learning
-
-```yaml
-DSA:
-  - C++
-  - Problem Solving
-  - Algorithms
-  - Data Structures
-
-Web Development:
-  - MERN Stack
-  - React
-  - Node.js
-  - Express.js
-  - MongoDB
-
-Backend:
-  - REST APIs
-  - Server-side Development
-```
-
----
-
-# 🛠️ Tech Stack
-
-## 💻 Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript" />
-</p>
-
-## 🌐 Frontend
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,angular,vue,tailwind" />
-</p>
-
-## ⚙️ Backend
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask" />
-</p>
-
-## 🗄️ Databases
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,oracle" />
-</p>
-
-## 📊 Data & Python Ecosystem
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-</p>
-
-## 🔧 Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
-</p>
-
----
-
-# 🌟 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🇮🇳 SmartBharat
-
-A collaborative web project focused on smart-city services and citizen engagement.
-
-**Stack**
-
-`HTML` `CSS` `JavaScript` `Node.js`
-
-<a href="https://github.com/Sankalpps/SmartBharat">
-<b>View Project →</b>
-</a>
-
-</td>
-
-<td width="50%">
-
-### 🌱 Carbon Footprint
-
-A project currently under development focused on carbon footprint related functionality.
-
-**Status**
-
-🟡 In Development
-
-<a href="https://github.com/Sankalpps/Carbon_foot_print">
-<b>View Repository →</b>
-</a>
-
-</td>
-</tr>
-</table>
-
----
-
-# 📈 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Sankalpps&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sankalpps&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Sankalpps&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Sankalpps&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" />
-
-</div>
-
----
-
-# 📊 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sankalpps&theme=tokyo-night&hide_border=true" />
-
-</div>
-
----
-
-# 📚 What I Work With
-
-<div align="center">
-
-| Area              | Technologies                                   |
-| ----------------- | ---------------------------------------------- |
-| 🧑‍💻 Programming | C • C++ • Java • Python • JavaScript           |
-| 🌐 Frontend       | HTML • CSS • React • Angular • Vue • Tailwind  |
-| ⚙️ Backend        | Node.js • Express • Flask                      |
-| 🗄️ Databases     | MongoDB • MySQL • PostgreSQL • Oracle          |
-| 📊 Data           | Python • Pandas • Seaborn                      |
-| 🔧 Tools          | Git • GitHub • VS Code • Linux                 |
-| 🧠 Core           | Data Structures • Algorithms • Problem Solving |
-
-</div>
-
----
-
-# 🎯 Current Goals
-
-```text
-☑ Strengthen Data Structures & Algorithms
-☑ Improve C++ problem solving
-☑ Build stronger MERN applications
-☑ Develop production-style projects
-☑ Participate in hackathons
-☑ Contribute to open-source projects
-☑ Gain real-world software development experience
-```
-
----
-
-# 🤝 Let's Collaborate
-
-I'm interested in collaborating on:
-
-**Open Source • Student Projects • Hackathons • Full-Stack Applications • Innovative Ideas**
-
-Have an interesting idea?
-
-📩 **[Let's Connect](mailto:sankalpps2020@gmail.com)**
-
----
-
-# 🌐 Connect With Me
 
 <p align="center">
-
-<a href="https://github.com/Sankalpps">
-<img src="https://img.shields.io/badge/GitHub-Sankalpps-181717?style=for-the-badge&logo=github"/>
-</a>
-  
-<a href="https://www.linkedin.com/in/sankalp-ps-423bab318/">
-<img src="https://img.shields.io/badge/LinkedIn-Sankalp%20P%20S-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://leetcode.com/u/v3wyp542hu/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://www.instagram.com/sankalp_usha/">
-<img src="https://img.shields.io/badge/Instagram-Profile-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
+  <a href="https://drive.google.com/file/d/10DLVP7skUAqkIhNcMq0-Vz59-ToTTzsi/view?usp=drivesdk"><img src="./assets/resume.png" width="138" alt="View résumé"></a>&nbsp;<a href="https://www.linkedin.com/in/sankalp-ps-423bab318/"><img src="./assets/linkedin.png" width="124" alt="LinkedIn"></a>
+  <a href="mailto:sankalpps2020@gmail.com"><img src="./assets/email.png" width="100" alt="Email"></a>&nbsp;<a href="https://leetcode.com/u/v3wyp542hu/"><img src="./assets/leetcode.png" width="133" alt="LeetCode"></a>
 </p>
+
+I build web apps with React and Node.js. Right now, I'm working on tools that help people find city services and understand their carbon footprint.
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sankalpps/SmartBharat"><img src="./assets/smartbharat.png" width="100%" alt="SmartBharat · Civic tech"></a>
+      <p>My team and I are building a platform where residents can find local services and take part in city initiatives.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Node.js</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sankalpps/Carbon_foot_print"><img src="./assets/carbon.png" width="100%" alt="Carbon Footprint · Climate"></a>
+      <p>I'm building a tracker that helps people see how their everyday choices affect their carbon footprint.</p>
+      <p><code>In development</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Sankalpps/SmartBharat"><strong>Explore SmartBharat&nbsp;↗</strong></a></td>
+    <td><a href="https://github.com/Sankalpps/Carbon_foot_print"><strong>Explore Carbon Footprint&nbsp;↗</strong></a></td>
+  </tr>
+</table>
+
+## Current focus
+
+- **Algorithms in C++** · Comparing how different data structures affect speed and memory use.
+- **MERN stack** · Connecting React apps to REST APIs built with Node.js, Express and MongoDB.
+- **AI and machine learning** · Exploring datasets and visualizing patterns with Python, Pandas and Seaborn.
+
+## Toolkit
+
+![C++, Python, JavaScript, TypeScript, React, Node.js, Express, MongoDB, Git and Linux](https://skillicons.dev/icons?i=cpp,python,js,ts,react,nodejs,express,mongodb,git,linux&theme=light&perline=10)
+
+<details>
+<summary><strong>See the full toolkit</strong></summary>
+
+| Area | Technologies |
+| :--- | :--- |
+| Languages | C, C++, Java, Python, JavaScript, TypeScript |
+| Frontend | HTML, CSS, React, Angular, Vue, Tailwind CSS |
+| Backend | Node.js, Express, Flask |
+| Databases | MongoDB, MySQL, PostgreSQL, Oracle |
+| Data analysis | Python, Pandas, Seaborn |
+| Tools | Git, GitHub, VS Code, Linux |
+
+</details>
+
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/Sankalpps#contribution-activity"><img width="100%" src="https://streak-stats.demolab.com/?user=Sankalpps&amp;mode=daily&amp;disable_animations=true&amp;hide_border=true&amp;background=F1F8FA&amp;ring=0C8076&amp;fire=0C8076&amp;currStreakNum=142E47&amp;sideNums=142E47&amp;currStreakLabel=08786F&amp;sideLabels=2E4D64&amp;dates=486479&amp;stroke=C3DAD9&amp;card_width=740&amp;card_height=182" alt="Total contributions, current streak in days and longest streak in days"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Sankalpps#contribution-activity"><img width="380" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sankalpps&amp;theme=default" alt="Stars, commits, pull requests, issues and repositories contributed to"></a>
+  <img width="380" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sankalpps&amp;theme=default" alt="Top languages by repository">
+</p>
+
+<a href="https://github.com/Sankalpps#contribution-activity"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sankalpps&amp;bg_color=FFFFFF&amp;color=344F69&amp;line=087F79&amp;point=155D84&amp;area=true&amp;area_color=8CD2CB&amp;hide_border=true&amp;hide_title=true" alt="Daily contributions over the last month"></a>
+
+<p align="center">
+  <a href="https://github.com/Sankalpps?tab=followers"><img width="86" src="https://img.shields.io/github/followers/Sankalpps?label=Followers&amp;style=flat&amp;labelColor=456076&amp;color=21618A" alt="GitHub followers"></a>
+  <img width="121" src="https://komarev.com/ghpvc/?username=Sankalpps&amp;label=Profile%20views&amp;color=0c796f&amp;style=flat" alt="Profile views">
+  &nbsp; <a href="https://github.com/Sankalpps#contribution-activity">Contribution&nbsp;calendar&nbsp;↗</a>
+</p>
+
+### GitHub trophies
+
+<p align="center">
+  <img width="100%" src="https://github-trophies.vercel.app/?username=Sankalpps&amp;theme=flat&amp;no-frame=true&amp;title=MultiLanguage,Commits,Repositories,Stars,Followers,PullRequest&amp;column=6&amp;margin-w=8&amp;margin-h=6" alt="Trophies for languages, commits, repositories, stars, followers and pull requests">
+</p>
+
+## Let's collaborate
+
+I'm open to **hackathons, student projects and open-source contributions**. If you're looking for a teammate, [email me](mailto:sankalpps2020@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/sankalp-ps-423bab318/) or [Instagram](https://www.instagram.com/sankalp_usha/).
 
 ---
 
 <div align="center">
 
-### 💭 Developer Philosophy
-
-> **"Build. Break. Learn. Improve. Repeat."**
-
-<br>
-
-⭐ **Thanks for visiting my profile!**
+*Build. Break. Learn. Improve. Repeat.*
 
 </div>
