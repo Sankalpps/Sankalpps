@@ -30,7 +30,7 @@ I build web apps with React and Node.js. Right now, I'm working on tools that he
   </tr>
 </table>
 
-### Fly Home Together
+<a href="https://github.com/Sankalpps/Fly-home-together"><img src="./assets/fly-home-together.png" width="50%" alt="Fly Home Together · Student travel"></a>
 
 A planning pilot for students to compare travel dates and pool interest in group flights across India.
 
